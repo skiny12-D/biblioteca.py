@@ -1,0 +1,15 @@
+biblioteca/
+│
+├── models.py          # Classes de domínio (Usuario, Aluno, Professor, Visitante, Livro, Emprestimo)
+├── auth_utils.py      # Funções de hashing/verificação de senha
+├── storage.py         # Persistência SQLite, CRUD, empréstimos, multas
+├── gui.py             # Interface Tkinter (login, abas, relatórios)
+├── main.py            # Ponto de entrada da aplicação
+│
+├── sample_data.py     # Dados de exemplo para popular a BD
+├── tests.py           # Testes unitários e de integração
+│
+├── migrations.sql     # Script SQL para atualizar BD existente
+├── README.md          # Documentação do projeto
+│
+└── biblioteca.db      # Base de dados SQLite (gerada automaticamente)
